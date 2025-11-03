@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<style>
+    body {
+        margin: 20px;
+        font-family: Arial, sans-serif;
+        color: #002147;
+        background: white;
+    }
+
+    .galeria {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 25px;
+        margin-top: 20px;
+    }
+
+    .album {
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .album img {
+        width: 160px;
+        height: auto;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        cursor: pointer;
+    }
+
+    .album:hover {
+        transform: scale(1.05);
+    }
+
+    .album:hover img {
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .album p {
+        margin-top: 8px;
+        font-weight: bold;
+    }
+
+    .spotify-btn {
+        display: inline-block;
+        margin-top: 5px;
+        padding: 6px 12px;
+        background: #1DB954;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+        transition: background 0.3s ease;
+    }
+
+    .spotify-btn:hover {
+        background: #17a74a;
+    }
+</style>
+</head>
+<body>
+
+    <h2>Discografia</h2>
+    <p>Seleção de Álbuns marcantes do <strong>Rei</strong> (clique na imagem ou no botão para ouvir no Spotify):</p>
+
+    <div class="galeria">
+
+        <div class="album">
+            <a href="https://open.spotify.com/intl-pt/album/4u5pPcFHGhcAc2zgdzGWdJ?si=BjLcYcRDTIm-NESFZPml7w" target="_blank">
+                <img src="splish_splash.jpg" alt="Capa Splish Splash">
+            </a>
+            <p>1963 - Splish Splash</p>
+            <a href="https://open.spotify.com/intl-pt/album/4u5pPcFHGhcAc2zgdzGWdJ?si=BjLcYcRDTIm-NESFZPml7w" target="_blank" class="spotify-btn">Ouvir no Spotify</a>
+        </div>
+
+        <div class="album">
+            <a href="https://open.spotify.com/intl-pt/album/3KeKUu9wPs4UblQt710AVl?si=p-41zTARTrej1lBsHR_IgQ" target="_blank">
+                <img src="ritmo_aventura.jpg" alt="Capa Em Ritmo de Aventura">
+            </a>
+            <p>1966 - Em Ritmo de Aventura</p>
+            <a href="https://open.spotify.com/intl-pt/album/3KeKUu9wPs4UblQt710AVl?si=p-41zTARTrej1lBsHR_IgQ" target="_blank" class="spotify-btn">Ouvir no Spotify</a>
+        </div>
+
+        <div class="album">
+            <a href="https://open.spotify.com/intl-pt/track/2BpZrHa9GS5o6vULVOoHnT?si=266ce63e546344db" target="_blank">
+                <img src="detalhes.jpg" alt="Capa Detalhes">
+            </a>
+            <p>1971 - Detalhes</p>
+            <a href="https://open.spotify.com/intl-pt/track/2BpZrHa9GS5o6vULVOoHnT?si=266ce63e546344db" target="_blank" class="spotify-btn">Ouvir no Spotify</a>
+        </div>
+
+        <div class="album">
+            <a href="https://open.spotify.com/intl-pt/album/1Wx1BLWiJ2pplwyjRn45Rk?si=DUvPNqL9Rd-wQ67B1ucrSg" target="_blank">
+                <img src="verde_amarelo.jpg" alt="Capa Verde e Amarelo">
+            </a>
+            <p>
+
+
+
+1984 - Verde e Amarelo</p> <a href="https://open.spotify.com/intl-pt/album/1Wx1BLWiJ2pplwyjRn45Rk?si=DUvPNqL9Rd-wQ67B1ucrSg" target="_blank" class="spotify-btn">Ouvir no Spotify</a> </div>
+
+
+    <div class="album">
+        <a href="https://open.spotify.com/intl-pt/album/2U0rQmEIxO2KLLEkB42mPZ?si=hshI_OzORtiq9uzifcYSvQ" target="_blank">
+            <img src="pra_sempre.jpg" alt="Capa Pra Sempre">
+        </a>
+        <p>2005 - Pra Sempre</p>
+        <a href="https://open.spotify.com/intl-pt/album/2U0rQmEIxO2KLLEkB42mPZ?si=hshI_OzORtiq9uzifcYSvQ" target="_blank" class="spotify-btn">Ouvir no Spotify</a>
+    </div>
+
+</div>
+
+
+</body>
+</html>
